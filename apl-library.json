@@ -1,0 +1,20 @@
+{
+  "name": "flask_migrate",
+  "package": "Flask-Migrate",
+  "version": "1.0.0",
+  "title": "مكتبة flask_migrate — مكتبة flask_migrate للغة APL للغة APL",
+  "description": "مكتبة flask_migrate للغة APL. كلمات عربية للغة APL تلف حزمة flask_migrate.",
+  "entry": "flask_migrate_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Flask-Migrate"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flask_migrate"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flask_migrate"
+}
